@@ -5,7 +5,7 @@ Please make sure to create your own (public) repo for your module under this org
 firstname-lastname-repo-name
 ```
 
-If you are continuing work from a previous student's module, make sure to use the use the "Import a repository" option when creating your new repository so that all of the previous student's code and commit history will be preserver. 
+If you are continuing work from a previous student's module, make sure to use the use the "Import a repository" option when creating your new repository so that you have all of the previous student's code as your starting code. 
 
 Everyone's current module assignment is listed below. 
 
