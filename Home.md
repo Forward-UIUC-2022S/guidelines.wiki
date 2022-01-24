@@ -7,7 +7,9 @@ firstname-lastname-repo-name
 
 Everyone's current module assignment is listed below. 
 
-* **Student name**: task assignment
+* **Naifu Zheng**: task assignment
+* **Henrik Tseng**: task assignment
+* **Nathen Smith**: task assignment
 <br>
 
 * **Student name**: task assignment
