@@ -77,7 +77,7 @@ Many of your modules may need to interact with a database, which means you will 
 
 Examples of bad SQL statement formatting: 
 
-```
+```python
 test_sql = “SELECT publication_id, parent_id, MAX(npmi * citation) AS publ_kw_score
 FROM Publication_Author JOIN Publication_FoS ON publication_id = publication_mag_id
 JOIN Publication ON Publication.id = publication_id JOIN Top_Keywords ON FoS_id = Top_Keywords.id WHERE author_id = %s
@@ -89,7 +89,7 @@ cur.execute(test_sql)
 
 In the above Python code snippet, the various clauses of the SQL statements are jumbled and hard to distinguish. Indentation and line breaks are not used. Below are examples of good SQL formatting: 
 
-```
+```python
 test_sql = “””
     SELECT publication_id, parent_id, 
     MAX(npmi * citation) AS publ_kw_score
@@ -109,7 +109,7 @@ cur.execute(test_sql)
 
 Another different, but still well-formatted SQL statement: 
 
-```
+```python
 test_sql = “””
     SELECT 
         publication_id, parent_id, MAX(npmi * citation) AS publ_kw_score
