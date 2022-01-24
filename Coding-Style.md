@@ -149,7 +149,7 @@ Avoid using multiple copies of the same file for versioning, use Github for vers
 
 ## Project Structure
 
-Employ folders with descriptive names and proper grouping of files to allow other users to easily find and navigate your code. For example, put all the data files under one folder. The structure of everyone’s module will vary. Here is a project structure
+Employ folders with descriptive names and proper grouping of files to allow other users to easily find and navigate your code. For example, put all the data files under one folder. The structure of everyone’s module will vary. Here is a basic recommended project template
 
 ```
 firstname-lastname-repo-name/
@@ -158,13 +158,12 @@ firstname-lastname-repo-name/
         -- eval_articles.csv
         -- train_articles.csv
         -- Keywords_Springer.csv
-    - trained_models/
-        -- best.model
+    - models/
+        -- large-train-ml-model/
     - src/
         -- all_main_python_files.py
    - tests/
-       -- data_preprocess_test.py
-       -- eval_pretrained_model_test.py
+       -- test1.py
 ```
 
 Maintain a requirements.txt file for all python modules (for dependencies installation). You can always test whether your requirements.txt has covered everything by creating a new Python virtual environment, activating it, then running pip install -r requirements.txt, and finally, trying running your module in this virtual environment. If your module runs without error, you have likely included all dependencies. 
