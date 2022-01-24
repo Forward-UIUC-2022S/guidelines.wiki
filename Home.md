@@ -9,9 +9,9 @@ If you are continuing work from a previous student's module, make sure to use th
 
 Everyone's current module assignment is listed below. 
 
-* **Naifu Zheng**: task assignment
-* **Henrik Tseng**: task assignment
-* **Nathen Smith**: task assignment
+* **Naifu Zheng**: find relationship sentence between two keywords ([previous iteration Github repo](https://github.com/Forward-UIUC-2021F/henrik-tseng-meaningful-relations-between-keywords))
+* **Henrik Tseng**: educational website and courses finder for keyword ([previous iteration Github repo](https://github.com/Forward-UIUC-2021F/zicheng-ma-educational-website-and-courses-finder-for-keyword))
+* **Nathen Smith**: dynamic institution report generator 
 <br>
 
 * **Student name**: task assignment
