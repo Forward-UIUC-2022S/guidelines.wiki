@@ -1,6 +1,3 @@
-# Coding Style Guidelines
-
-
 Each coding language has its own naming conventions (for classes, variables, functions, etc.). Many of you are using Python, so I have included those naming conventions below. Some of you will be using other languages as well, so make sure you know the conventions for your language as they will be different! 
 
 
