@@ -21,7 +21,7 @@ Try to use full sentences while commenting, capitalize the first letter. Indent 
 
 Multiline comments (A.K.A. docstrings): used to document all important, modular components in python (i.e. modules, functions, classes, and methods). Example: 
 
-```
+```python
 def complex(real=0.0, imag=0.0):
     """Form a complex number.
 
@@ -36,7 +36,7 @@ def complex(real=0.0, imag=0.0):
 
 Single line comments: used to document snippets of codes within modular components. Example: 
 
-```
+```python
 # Convert and store paper information
 papers = []
 for entity in entities:
@@ -61,7 +61,7 @@ if author_id is None
 
 When transforming each element of an array, considering using the following shorthand notation (easier to use and improves readability as opposed to for loops):
 
-```
+```python
 author_names = [t[0] for t in author_tuples]
 ```
 
@@ -149,13 +149,25 @@ Avoid using multiple copies of the same file for versioning, use Github for vers
 
 ## Project Structure
 
-Employ folders with descriptive names and proper grouping of files to allow other users to easily find and navigate your code. For example, put all the data files under one folder. The structure of everyone’s module will vary. 
+Employ folders with descriptive names and proper grouping of files to allow other users to easily find and navigate your code. For example, put all the data files under one folder. The structure of everyone’s module will vary. Here is a project structure
 
-Always use include a `README.txt` with general descriptions of the project file structure. 
+```
+firstname-lastname-repo-name/
+    - requirements.txt
+    - data/ 
+        -- eval_articles.csv
+        -- train_articles.csv
+        -- Keywords_Springer.csv
+    - trained_models/
+        -- best.model
+    - src/
+        -- all_main_python_files.py
+   - tests/
+       -- data_preprocess_test.py
+       -- eval_pretrained_model_test.py
+```
 
-Maintain a requirements.txt file for all python modules (for dependencies installation). You can always test whether your requirements.txt has covered everything by creating a new Python virtual environment, activating it, then running pip install -r requirements.txt, and finally, trying running your module in this virtual environment. If your module runs without error, you have most likely included all dependencies. 
-
-These steps may be slightly different, these steps may be different. 
+Maintain a requirements.txt file for all python modules (for dependencies installation). You can always test whether your requirements.txt has covered everything by creating a new Python virtual environment, activating it, then running pip install -r requirements.txt, and finally, trying running your module in this virtual environment. If your module runs without error, you have likely included all dependencies. 
 
 As always, maintain code modularity on all granularities (function, file, folder)
 
