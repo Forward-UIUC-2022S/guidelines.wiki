@@ -14,6 +14,8 @@ Everyone's current module assignment is listed below.
 * **Nathen Smith**: dynamic institution report generator 
 <br>
 
-* **Student name**: task assignment
+* **Jiaqi Cao**: MAG API service lead
+* **Kshitij Sinha**: top papers MAG API service
+* **Sanjana Pingali**: top professors MAG API service
 <br>
 
