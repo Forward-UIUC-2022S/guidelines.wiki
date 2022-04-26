@@ -51,16 +51,22 @@ Use descriptive names for function and variables.
 
 A few additional miscellaneous tips for Python coding:
 
-To test if a variable equals None use the keyword 	is , i.e.: 
+To test if a variable equals None, use 
 
-if author_id is None
+```python
+if author_id is None:
+    pass
+```
 
 
-When transforming each element of an array, considering using the following shorthand notation (easier to use and improves readability as opposed to for loops):
+When transforming each element of an array, considering using the following shorthand notation:
 
 ```python
 author_names = [t[0] for t in author_tuples]
 ```
+
+For simple transformations, this syntax easier to use and improves readability when compared to for loops. However, for more complex transformations, you should stick to for loops.
+
 
 
 
