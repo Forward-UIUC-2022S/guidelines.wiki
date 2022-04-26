@@ -1,4 +1,4 @@
-Include a brief summary of your module here. For example: this module is responsible for classifying pieces of text into a field using a neural network on top of BERT. 
+Include a brief summary of your module here. For example: this module is responsible for classifying pieces of text using a neural network on top of BERT. 
 
 ## Setup
 
