@@ -51,11 +51,11 @@ Go to [our shared google Drive space](https://drive.google.com/drive/folders/1rx
 
 
 ## Functional Design (Usage)
-Describe all functions / classes that will be available to users of your module. This section should be oriented towards users who want to _apply_ your module! This means that you should **not** include internal functions that won't be useful to the user in this section. You can think of it like creating a documentation for the functions of your package. Be sure to also include a short description of what task your function is responsible for if it is not apparent. You simply need to provide the outline of what your function will input and output. You do not need to write the pseudo code of your function body. 
+Describe all functions / classes that will be available to users of your module. This section should be oriented towards users who want to _apply_ your module! This means that you should **not** include internal functions that won't be useful to the user in this section. You can think of this section as a documentation for the functions of your package. Be sure to also include a short description of what task each function is responsible for if it is not apparent. You only need to provide the outline of what your function will input and output. You do not need to write the pseudo code of the body of the functions. 
 
-* Takes as input a single string representing a document and outputs confidence scores for each possible class / field in a dictionary
+* Takes as input a list of strings, each representing a document and outputs confidence scores for each possible class / field in a dictionary
 ```python
-    def classify_docs(docs):
+    def classify_docs(docs: list[str]):
         ... 
         return [
             { 'cs': cs_score, 'math': math_score, ..., 'chemistry': chemistry_score },
