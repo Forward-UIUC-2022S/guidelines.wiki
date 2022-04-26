@@ -1,5 +1,7 @@
 Include a brief summary of your module here. For example: this module is responsible for classifying pieces of text using a neural network on top of BERT. 
 
+Note: if this is a second or latter iteration of a module, you may reuse the old iteration's README as a starting point (you should still update it). 
+
 ## Setup
 
 List the steps needed to install your module's dependencies: 
